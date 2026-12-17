@@ -30,7 +30,8 @@ a profissionais da região. Uma conta serve para contratar e para trabalhar.
 
 ## O que testar, nesta ordem
 
-1. Primeira abertura: animação de entrada, tela de boas-vindas, login.
+1. Primeira abertura: animação de entrada, tela de boas-vindas, login. Se aparecer o aviso de
+   atualização ("Reiniciar agora"), toque nele: é esperado e carrega a versão mais nova do app.
 2. O objetivo da sua persona (`goal` em personas.json), do começo ao fim.
 3. Navegação pelas abas: Início, Explorar, + (publicar), Agenda, Perfil.
 4. Perfil profissional (Perfil > "Perfil profissional"): passo a passo de área, especialidade,
